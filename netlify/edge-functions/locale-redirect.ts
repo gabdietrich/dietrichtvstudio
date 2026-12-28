@@ -104,13 +104,13 @@ function isLocaleHome(pathname: string): boolean {
 const HOME_META = {
   en: {
     title: 'Dietrich.tv Studio · Gabriel Dietrich, director',
-    description: 'Dietrich.tv Studio, São Paulo. Films directed by Gabriel Dietrich for LVMH, Nike, Natura, Art Basel and Le Bon Marché. Advertising, fashion, art.',
+    description: 'Cinema at the intersection of brands, culture and technology. An independent, director-led studio for film and creative post-production.',
     keywords: 'Dietrich.tv Studio, Gabriel Dietrich, film director, studio, direction, director-led post-production, creative post-production, cinema, culture, brand, São Paulo, Brazil, commercial, music video, documentary, brand films',
     locale: 'en_US',
   },
   pt: {
     title: 'Dietrich.tv Studio · Gabriel Dietrich, director',
-    description: 'Dietrich.tv Studio, São Paulo. Filmes dirigidos por Gabriel Dietrich para LVMH, Nike, Natura, Art Basel e Le Bon Marché. Publicidade, moda, arte.',
+    description: 'Cinema na interseção entre marcas, cultura e tecnologia. Estúdio independente de direção e pós-produção criativa.',
     keywords: 'Dietrich.tv Studio, Gabriel Dietrich, film director, estúdio, direção, director-led post-production, creative post-production, pós-produção criativa, cinema, cultura, marca, São Paulo, Brasil, comercial, videoclipe, documentário, filmes para marcas',
     locale: 'pt_BR',
   },

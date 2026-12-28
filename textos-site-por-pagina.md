@@ -415,11 +415,11 @@ Our portfolio also expands into the musical and artistic fields, with music vide
 
 **PT meta.description**
 
-Descubra filmes inovadores do Dietrich.tv Studio: Estúdio de produção premiado expandindo criatividade com inteligência artificial. Trabalhos para Disney+, Natura, Hering. Sediado em São Paulo, Brasil.
+Cinema na interseção entre marcas, cultura e tecnologia. Estúdio independente de direção e pós-produção criativa.
 
 **EN meta.description**
 
-Discover groundbreaking films by Dietrich.tv Studio: Award-winning production company pushing creative boundaries with artificial intelligence. Work with global brands like Disney+, Natura, Hering. Based in São Paulo, Brazil.
+Cinema at the intersection of brands, culture and technology. An independent, director-led studio for film and creative post-production.
 
 **PT meta.keywords**
 
