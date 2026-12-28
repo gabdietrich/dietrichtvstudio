@@ -19,7 +19,9 @@
     "logoAlt": "Dietrich.tv Studio"
   },
   "homepage": {
-    "mainText": "Dietrich.tv Studio é um estúdio de cinema em São Paulo, dirigido por Gabriel Dietrich. Filmes para LVMH, Le Bon Marché, Nike, Natura, Art Basel. Cinema, cultura e marca.",
+    "eyebrow": "Dietrich.tv Studio",
+    "mainText": "Cinema na interseção entre marcas, cultura e tecnologia.",
+    "subText": "Estúdio independente de direção e pós-produção criativa.",
     "categories": {
       "all": "Todos",
       "brands": "Marcas",

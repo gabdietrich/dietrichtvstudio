@@ -894,9 +894,15 @@ export default function WorkPage({ onNavigate, initialCategory = 'all', onCatego
         <div className="max-w-7xl mx-auto px-[15px] mb-16">
           {/* Main statement */}
           <div className="mb-12">
-            <h1 className="text-3xl md:text-4xl lg:text-5xl text-black leading-tight max-w-4xl" style={{ fontFamily: "'Geist', sans-serif", fontWeight: 300 }}>
+            <p className="text-sm uppercase text-black/70 mb-6" style={{ fontFamily: "'Geist', sans-serif", letterSpacing: '0.04em' }}>
+              {t('homepage.eyebrow')}
+            </p>
+            <h1 className="text-3xl md:text-4xl lg:text-5xl text-black leading-tight max-w-4xl" style={{ textWrap: 'balance', fontFamily: "'Geist', sans-serif", fontWeight: 300 }}>
               {renderMainText(t('homepage.mainText'))}
             </h1>
+            <p className="text-lg text-black/70 max-w-4xl" style={{ marginTop: '24px', fontFamily: "'Geist', sans-serif", fontWeight: 300 }}>
+              {t('homepage.subText')}
+            </p>
           </div>
           
           {/* Another horizontal line */}
