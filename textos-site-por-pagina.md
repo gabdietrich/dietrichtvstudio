@@ -44,7 +44,6 @@ Rotas com locale: `/pt/...` e `/en/...` (ex.: `/pt/contact`, `/en/grand-soir-by-
 
 | PT | EN |
 |----|-----|
-| Dietrich.tv Studio | Dietrich.tv Studio |
 | Cinema na interseção entre marcas, cultura e tecnologia. | Cinema at the intersection of brands, culture and technology. |
 | Estúdio independente de direção e pós-produção criativa. | An independent, director-led studio for film and creative post-production. |
 
