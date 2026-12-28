@@ -104,7 +104,7 @@ function isLocaleHome(pathname: string): boolean {
 const HOME_META = {
   en: {
     title: 'Dietrich.tv Studio · Gabriel Dietrich, director',
-    description: 'Cinema at the intersection of brands, culture and technology. An independent, director-led studio for film and creative post-production.',
+    description: 'Cinema at the intersection of brands, culture and technology. We are an independent, director-led studio for film and creative post-production.',
     keywords: 'Dietrich.tv Studio, Gabriel Dietrich, film director, studio, direction, director-led post-production, creative post-production, cinema, culture, brand, São Paulo, Brazil, commercial, music video, documentary, brand films',
     locale: 'en_US',
   },

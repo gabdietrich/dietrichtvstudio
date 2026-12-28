@@ -45,7 +45,7 @@ Rotas com locale: `/pt/...` e `/en/...` (ex.: `/pt/contact`, `/en/grand-soir-by-
 | PT | EN |
 |----|-----|
 | Cinema na interseção entre marcas, cultura e tecnologia. | Cinema at the intersection of brands, culture and technology. |
-| Somos um estúdio independente de direção e pós-produção criativa. | An independent, director-led studio for film and creative post-production. |
+| Somos um estúdio independente de direção e pós-produção criativa. | We are an independent, director-led studio for film and creative post-production. |
 
 ### Filtros de categoria (`homepage.categories`)
 
@@ -419,7 +419,7 @@ Cinema na interseção entre marcas, cultura e tecnologia. Somos um estúdio ind
 
 **EN meta.description**
 
-Cinema at the intersection of brands, culture and technology. An independent, director-led studio for film and creative post-production.
+Cinema at the intersection of brands, culture and technology. We are an independent, director-led studio for film and creative post-production.
 
 **PT meta.keywords**
 
