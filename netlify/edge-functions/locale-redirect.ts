@@ -110,7 +110,7 @@ const HOME_META = {
   },
   pt: {
     title: 'Dietrich.tv Studio · Gabriel Dietrich, director',
-    description: 'Cinema na interseção entre marcas, cultura e tecnologia. Estúdio independente de direção e pós-produção criativa.',
+    description: 'Cinema na interseção entre marcas, cultura e tecnologia. Somos um estúdio independente de direção e pós-produção criativa.',
     keywords: 'Dietrich.tv Studio, Gabriel Dietrich, film director, estúdio, direção, director-led post-production, creative post-production, pós-produção criativa, cinema, cultura, marca, São Paulo, Brasil, comercial, videoclipe, documentário, filmes para marcas',
     locale: 'pt_BR',
   },
